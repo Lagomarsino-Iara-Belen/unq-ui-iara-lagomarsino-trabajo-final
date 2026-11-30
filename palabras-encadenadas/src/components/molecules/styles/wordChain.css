@@ -1,0 +1,53 @@
+.cadena-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #7c746c;
+  margin-bottom: 1rem;
+}
+
+.ultima-badge {
+  color: #d97757;
+}
+
+/* Lista horizontal estilo tarjetas */
+.cadena-lista {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.palabra-card {
+  background-color: #f7f6f0;
+  border: 1px solid #e6e3d8;
+  border-radius: 12px;
+  padding: 0.85rem 1.4rem;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #4a453e;
+}
+
+/* Tarjeta destacada (última palabra) */
+.palabra-card.ultima {
+  background-color: #fcf3ef;
+  border: 1.5px solid #e8a58e;
+  color: #c85a32;
+}
+
+.letra-subrayada {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 2px;
+  font-weight: 700;
+}
+
+.flecha {
+  color: #a39e93;
+  font-size: 1.1rem;
+}

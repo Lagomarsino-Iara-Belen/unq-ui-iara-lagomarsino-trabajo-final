@@ -1,0 +1,74 @@
+.input-label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+  font-size: 0.95rem;
+}
+
+.input-group {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 1rem 1.2rem;
+  font-size: 1rem;
+  border: 1.5px solid #e2dfd7;
+  border-radius: 12px;
+  background-color: #ffffff;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.input-group input:focus {
+  border-color: #d97757;
+}
+
+.reloj-section {
+    width: 100%;
+    max-width: 500px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.reloj-barra-fondo {
+    width: 100%;
+    height: 12px;
+    background-color: #e5e5e5;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.reloj-barra-progreso {
+    height: 100%;
+    margin: 0 auto;
+    background-color: #16a34a;
+    border-radius: 20px;
+    transition: width 1s linear;
+}
+
+.reloj-numero {
+    margin-top: 12px;
+    font-size: 28px;
+    font-weight: bold;
+    font-variant-numeric: tabular-nums;
+}
+
+.validando-msg {
+    color: #64748b;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+.error-msg {
+    color: #dc2626;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+.btn-reiniciar {
+    margin-top: 15px;
+    padding: 10px 20px;
+    cursor: pointer;
+}

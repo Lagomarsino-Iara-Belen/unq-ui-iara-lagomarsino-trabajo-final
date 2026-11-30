@@ -1,0 +1,20 @@
+.btn-generico {
+  background-color: #ecc6b8;
+  color: #2d241e;
+  border: none;
+  border-radius: 12px;
+  padding: 0.9rem 1.6rem; /* Le damos padding arriba/abajo para que funcione solo en cualquier lado */
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-generico:hover:not(:disabled) {
+  background-color: #e2b19f;
+}
+
+.btn-generico:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

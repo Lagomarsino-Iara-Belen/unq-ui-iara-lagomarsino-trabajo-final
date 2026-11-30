@@ -1,8 +1,14 @@
+import './buttonGeneric.css';
 
-function ButtonGeneric({ name, funcion = () => {}}) {
+function ButtonGeneric({ name, funcion = () => {}, type = 'button', disabled = false, className = ''}) {
     return(
-        <button onClick={funcion} >
-        {name}
+        <button 
+            type={type} 
+            onClick={funcion} 
+            disabled={disabled} 
+            className={`btn-generico ${className}`}
+        >
+            {name}
         </button>
     )
 }
