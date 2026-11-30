@@ -11,6 +11,11 @@
 .ultima-badge {
   color: #d97757;
 }
+.cadena-lista li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
 
 /* Lista horizontal estilo tarjetas */
 .cadena-lista {

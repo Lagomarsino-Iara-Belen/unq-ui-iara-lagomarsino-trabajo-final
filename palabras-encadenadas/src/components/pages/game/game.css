@@ -1,0 +1,9 @@
+.game-container {
+  max-width: 720px;
+  margin: 2rem auto;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #3d352e;
+  background-color: #fdfcf9;
+  padding: 2rem;
+  border-radius: 16px;
+}

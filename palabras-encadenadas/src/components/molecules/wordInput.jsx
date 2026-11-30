@@ -4,6 +4,8 @@ import './styles/wordInput.css';
 import { toast } from 'react-toastify';
 import ButtonGeneric from '../atoms/buttonGeneric';
 import { validateWord } from '../../services/word.service';
+import trofeoIcon from '../icons/trophy.svg';
+
 
 const TIEMPO_MAXIMO = 15;
 
@@ -11,6 +13,8 @@ const WordInput = ({ palabras, agregarPalabra, reiniciarPartida }) => {
 
     const [tiempo, setTiempo] = useState(TIEMPO_MAXIMO);
     const [validando, setValidando] = useState(false);
+    const [puntuacion, setPuntuacion] = useState(0);
+
     //.at(-1) me da la ultima palabra, y luego me da la ultima letra de la palabra
     const ultimaLetra = palabras.at(-1)?.at(-1) ?? '';
     const esPrimeraPalabra = palabras.length === 0;
@@ -57,6 +61,7 @@ const WordInput = ({ palabras, agregarPalabra, reiniciarPartida }) => {
                 }
 
                 agregarPalabra(nuevaPalabra);
+                setPuntuacion(prev => prev + nuevaPalabra.length);
                 setTiempo(TIEMPO_MAXIMO);
             })
             .catch((error) => {
@@ -72,6 +77,7 @@ const WordInput = ({ palabras, agregarPalabra, reiniciarPartida }) => {
     // Reiniciar partida
     const reiniciarJuego = () => {
         reiniciarPartida();
+        setPuntuacion(0);
         setTiempo(TIEMPO_MAXIMO);
     };
 
@@ -123,6 +129,21 @@ const WordInput = ({ palabras, agregarPalabra, reiniciarPartida }) => {
                 </div>
 
             </div>
+
+            <div className="puntuacion-section">
+                <div className="trofeo-icono">
+                    <img src={trofeoIcon} alt="Trofeo" />
+                </div>
+
+                <div className="puntuacion-info">
+                    <span className="puntuacion-titulo">Tu puntuación</span>
+                    <div className="puntuacion-valor">
+                        <span className="puntuacion-numero">{puntuacion}</span>
+                        <span className="puntuacion-pts">pts</span>
+                    </div>
+                </div>
+            </div>
+
         </>
     );
 };

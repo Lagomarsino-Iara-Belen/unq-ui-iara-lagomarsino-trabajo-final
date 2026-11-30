@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import WordChain from '../../molecules/wordChain';
 import WordInput from '../../molecules/wordInput';
-
+import './game.css';
 
 const Game = () => {
     const [palabras, setPalabras] = useState([]);

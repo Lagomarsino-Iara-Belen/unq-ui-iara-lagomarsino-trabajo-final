@@ -1,26 +1,41 @@
 import { useNavigate } from "react-router";
 import ButtonGeneric from "../../atoms/buttonGeneric";
+import "./home.css";
 
 const Home = () => {
     const navigate = useNavigate();
 
-    return(
-        <>
-            <p> Palabras Encadenadas </p>
-            <p> Conecta la última letra con un nuevo comienzo. ¿Hasta dónde llegarás? </p>
-            <p> Reglas del juego: </p>
-            <ul>
-                <li> Comenza la partida con una palabra. Cuando escribas la siguiente debe comenzar 
-                    con la ultima letra de la palabra anterior. Ej: manzana → anana </li>
-                <li> Tenes 15 segundos para ingresar una palabra valida. Cuando esta se confirma el temporizador 
-                    vuelve a 15 otra vez.
-                </li>
-                <li> Las palabras validas son aquella que existen en el diccionario español, cumpla con las normas 
-                    del juego y no haya sido utilizada anteriormente en la partida. </li>
-            </ul>
-            <ButtonGeneric name="Jugar" funcion={() => navigate('/jugar')} />
-        </>
-    )
-}
+    return (
+        <div className="home-container">
+            <header className="home-header">
+                <h1 className="home-titulo">Palabras Encadenadas</h1>
+                <p className="home-subtitulo"> Conecta la última letra con un nuevo comienzo. </p>
+                <p className="home-subtitulo"> ¿Hasta dónde llegarás? </p>
+            </header>
+
+            <section className="reglas-card">
+                <h2 className="reglas-titulo">REGLAS DEL JUEGO</h2>
+                <ul className="reglas-lista">
+                    <li>
+                        Comenzá la partida con una palabra. Cuando escribas la siguiente debe comenzar
+                        con la última letra de la palabra anterior. Ej: <strong>manzana → anana</strong>
+                    </li>
+                    <li>
+                        Tenés <strong>15 segundos</strong> para ingresar una palabra válida. Cuando esta se confirma el temporizador
+                        vuelve a 15 otra vez.
+                    </li>
+                    <li>
+                        Las palabras válidas son aquellas que existen en el diccionario español, cumplen con las normas
+                        del juego y no hayan sido utilizadas anteriormente en la partida.
+                    </li>
+                </ul>
+            </section>
+
+            <div className="home-acciones">
+                <ButtonGeneric name="Jugar" funcion={() => navigate('/jugar')} />
+            </div>
+        </div>
+    );
+};
 
 export default Home;
