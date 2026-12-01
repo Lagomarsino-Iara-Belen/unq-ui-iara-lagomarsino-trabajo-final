@@ -6,6 +6,7 @@ import ButtonGeneric from '../atoms/buttonGeneric';
 import ScoreDisplay from '../atoms/scoreDisplay';
 import { validateWord } from '../../services/word.service';
 import { useGame } from '../../hooks/useGame';
+import { RUTAS } from '../../constants/rutas';
 
 
 const TIEMPO_MAXIMO = 15;
@@ -38,7 +39,7 @@ const WordInput = () => {
     useEffect(() => {
         if (tiempo === 0 && !esPrimeraPalabra) {
             terminarPartida();
-            navigate('/fin-del-juego');
+            navigate(RUTAS.FIN_DEL_JUEGO);
         }
     }, [tiempo, esPrimeraPalabra, terminarPartida, navigate]);
 

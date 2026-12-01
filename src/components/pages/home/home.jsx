@@ -1,5 +1,6 @@
 import { useNavigate } from "react-router";
 import ButtonGeneric from "../../atoms/buttonGeneric";
+import { RUTAS } from "../../../constants/rutas";
 import "./home.css";
 
 const Home = () => {
@@ -32,7 +33,12 @@ const Home = () => {
             </section>
 
             <div className="home-acciones">
-                <ButtonGeneric name="Jugar" funcion={() => navigate('/jugar')} />
+                <ButtonGeneric name="Jugar" funcion={() => navigate(RUTAS.JUGAR)} />
+                <ButtonGeneric
+                    name="Clasificación"
+                    funcion={() => navigate(RUTAS.CLASIFICACION)}
+                    className="btn-secundario"
+                />
             </div>
         </div>
     );

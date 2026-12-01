@@ -3,7 +3,8 @@
   margin: 2rem auto;
   font-family: system-ui, -apple-system, sans-serif;
   color: #3d352e;
-  background-color: #fdfcf9;
+  background-color: #CCEAE0;
   padding: 2rem;
   border-radius: 16px;
+  border: 1px solid #ACDDCD;
 }

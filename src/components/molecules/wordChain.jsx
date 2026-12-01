@@ -1,6 +1,9 @@
+import { useGame } from '../../hooks/useGame';
 import './styles/wordChain.css';
 
-const WordChain = ({ palabras, titulo = 'ASÍ VA TU CADENA', mostrarBadge = true }) => {
+const WordChain = ({ titulo = 'ASÍ VA TU CADENA', mostrarBadge = true }) => {
+    const { palabras } = useGame();
+
     if (palabras.length === 0) return null;
 
     return (

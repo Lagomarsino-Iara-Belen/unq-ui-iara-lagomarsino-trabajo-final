@@ -4,13 +4,13 @@
     gap: 1rem;
     padding-top: 1.25rem;
     margin-top: 1.5rem;
-    border-top: 1px solid #e6e3d8;
+    border-top: 1px solid #4a453e;
 }
 
 .trofeo-icono {
     width: 48px;
     height: 48px;
-    background-color: #e4ecd8;
+    background-color: #62C4CB;
     border-radius: 14px;
     display: flex;
     align-items: center;

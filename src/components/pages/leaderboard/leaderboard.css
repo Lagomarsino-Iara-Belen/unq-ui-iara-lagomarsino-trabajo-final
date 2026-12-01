@@ -1,0 +1,142 @@
+.clasificacion-container {
+  max-width: 720px;
+  margin: 2rem auto;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #3d352e;
+  background-color: #CCEAE0;
+  padding: 2.5rem 2rem;
+  border-radius: 16px;
+  border: 1px solid #ACDDCD;
+}
+
+/* Título + ícono del podio */
+.clasificacion-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.85rem;
+  margin-bottom: 2rem;
+}
+
+.clasificacion-titulo {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: #2c2621;
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.clasificacion-icono {
+  width: 48px;
+  height: 48px;
+  background-color: transparent;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.clasificacion-icono img {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+}
+
+/* Tarjeta con la lista */
+.clasificacion-card {
+  background-color: #ACDDCD;
+  border: 1px solid #8BD0B9;
+  border-radius: 14px;
+  padding: 0.5rem 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.clasificacion-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.clasificacion-fila {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid #4a453e;
+}
+
+.clasificacion-fila:last-child {
+  border-bottom: none;
+}
+
+.usuario-icono {
+  width: 44px;
+  height: 44px;
+  background-color: #FCF9F0;
+  border: 1px solid #F4E9C7;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.usuario-icono img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+.usuario-nombre {
+  flex: 1;
+  min-width: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #332009;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.usuario-posicion-puntaje {
+  display: flex;
+  align-items: baseline;
+  gap: 0.3rem;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #1f2922;
+  font-variant-numeric: tabular-nums;
+}
+
+.usuario-pts {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #5c6356;
+}
+
+/* Estado vacío */
+.clasificacion-vacia {
+  text-align: center;
+  padding: 2.5rem 1rem;
+}
+
+.vacia-titulo {
+  margin: 0 0 0.4rem 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #4a453e;
+}
+
+.vacia-subtitulo {
+  margin: 0;
+  color: #7c746c;
+}
+
+/* Botones */
+.clasificacion-acciones {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}

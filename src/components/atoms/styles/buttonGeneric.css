@@ -1,5 +1,5 @@
 .btn-generico {
-  background-color: #ecc6b8;
+  background-color: #FDB35E;
   color: #2d241e;
   border: none;
   border-radius: 12px;
@@ -11,10 +11,30 @@
 }
 
 .btn-generico:hover:not(:disabled) {
-  background-color: #e2b19f;
+  background-color: #FC9929;
 }
 
 .btn-generico:disabled {
   opacity: 0.5;
   cursor: not-allowed;
+}
+
+/* Variante secundaria (se usa en varias páginas) */
+.btn-generico.btn-secundario {
+  background-color: #82BA82;
+  color: #2d241e;
+}
+
+.btn-generico.btn-secundario:hover:not(:disabled) {
+  background-color: #5BA45B;
+}
+
+/* Variante terciaria */
+.btn-generico.btn-terciario {
+  background-color: #F78336;
+  color: #2d241e;
+}
+
+.btn-generico.btn-terciario:hover:not(:disabled) {
+  background-color: #BD4F08;
 }
