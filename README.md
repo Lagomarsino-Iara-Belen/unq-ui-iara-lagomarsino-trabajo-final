@@ -2,7 +2,6 @@
 
 - **Git** (que incluye Git Bash)
 - **Node.js 24.19.0** (se instala con nvm, ver abajo)
-- **Visual
 - **Conexión a internet**: las palabras se validan contra una API externa y sin conexión el juego no puede validarlas.
 
 ## Instalación
