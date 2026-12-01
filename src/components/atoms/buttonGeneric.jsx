@@ -1,4 +1,4 @@
-import './buttonGeneric.css';
+import './styles/buttonGeneric.css';
 
 function ButtonGeneric({ name, funcion = () => {}, type = 'button', disabled = false, className = ''}) {
     return(

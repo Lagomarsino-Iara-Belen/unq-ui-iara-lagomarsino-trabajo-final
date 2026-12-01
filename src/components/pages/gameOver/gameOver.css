@@ -1,0 +1,37 @@
+.game-over-container {
+  max-width: 720px;
+  margin: 2rem auto;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #3d352e;
+  background-color: #fdfcf9;
+  padding: 2.5rem 2rem;
+  border-radius: 16px;
+  border: 1px solid #ece9df;
+}
+
+.game-over-titulo {
+  text-align: center;
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: #2c2621;
+  margin: 0 0 2rem 0;
+  letter-spacing: -0.02em;
+}
+
+.game-over-acciones {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+/* Variante secundaria del botón genérico */
+.btn-generico.btn-secundario {
+  background-color: #82BA82;
+  color: #2d241e;
+}
+
+.btn-generico.btn-secundario:hover:not(:disabled) {
+  background-color: #5BA45B;
+}

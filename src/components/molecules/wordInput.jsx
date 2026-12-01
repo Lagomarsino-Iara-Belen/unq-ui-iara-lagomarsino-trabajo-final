@@ -1,19 +1,22 @@
-
 import { useState, useEffect } from 'react';
+import { useNavigate } from 'react-router';
 import './styles/wordInput.css';
 import { toast } from 'react-toastify';
 import ButtonGeneric from '../atoms/buttonGeneric';
+import ScoreDisplay from '../atoms/scoreDisplay';
 import { validateWord } from '../../services/word.service';
-import trofeoIcon from '../icons/trophy.svg';
+import { useGame } from '../../hooks/useGame';
 
 
 const TIEMPO_MAXIMO = 15;
 
-const WordInput = ({ palabras, agregarPalabra, reiniciarPartida }) => {
+const WordInput = () => {
+
+    const { palabras, puntuacion, agregarPalabra, terminarPartida } = useGame();
+    const navigate = useNavigate();
 
     const [tiempo, setTiempo] = useState(TIEMPO_MAXIMO);
     const [validando, setValidando] = useState(false);
-    const [puntuacion, setPuntuacion] = useState(0);
 
     //.at(-1) me da la ultima palabra, y luego me da la ultima letra de la palabra
     const ultimaLetra = palabras.at(-1)?.at(-1) ?? '';
@@ -30,6 +33,14 @@ const WordInput = ({ palabras, agregarPalabra, reiniciarPartida }) => {
         return () => clearInterval(intervalo);
 
     }, [esPrimeraPalabra, validando, tiempo]);
+
+    // Fin de partida: se acabó el tiempo
+    useEffect(() => {
+        if (tiempo === 0 && !esPrimeraPalabra) {
+            terminarPartida();
+            navigate('/fin-del-juego');
+        }
+    }, [tiempo, esPrimeraPalabra, terminarPartida, navigate]);
 
     // Validar y encadenar palabra
     const enviarPalabra = (formData) => {
@@ -61,7 +72,6 @@ const WordInput = ({ palabras, agregarPalabra, reiniciarPartida }) => {
                 }
 
                 agregarPalabra(nuevaPalabra);
-                setPuntuacion(prev => prev + nuevaPalabra.length);
                 setTiempo(TIEMPO_MAXIMO);
             })
             .catch((error) => {
@@ -72,13 +82,6 @@ const WordInput = ({ palabras, agregarPalabra, reiniciarPartida }) => {
                 }
             })
             .finally(() => setValidando(false))
-    };
-
-    // Reiniciar partida
-    const reiniciarJuego = () => {
-        reiniciarPartida();
-        setPuntuacion(0);
-        setTiempo(TIEMPO_MAXIMO);
     };
 
     const porcentajeTiempo = (tiempo / TIEMPO_MAXIMO) * 100;
@@ -130,19 +133,7 @@ const WordInput = ({ palabras, agregarPalabra, reiniciarPartida }) => {
 
             </div>
 
-            <div className="puntuacion-section">
-                <div className="trofeo-icono">
-                    <img src={trofeoIcon} alt="Trofeo" />
-                </div>
-
-                <div className="puntuacion-info">
-                    <span className="puntuacion-titulo">Tu puntuación</span>
-                    <div className="puntuacion-valor">
-                        <span className="puntuacion-numero">{puntuacion}</span>
-                        <span className="puntuacion-pts">pts</span>
-                    </div>
-                </div>
-            </div>
+            <ScoreDisplay puntuacion={puntuacion} />
 
         </>
     );

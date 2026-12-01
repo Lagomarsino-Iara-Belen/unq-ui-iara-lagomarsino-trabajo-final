@@ -1,17 +1,18 @@
-
 import './styles/wordChain.css';
 
-const WordChain = ({ palabras }) => {
+const WordChain = ({ palabras, titulo = 'ASÍ VA TU CADENA', mostrarBadge = true }) => {
     if (palabras.length === 0) return null;
 
     return (
         <div className="cadena-section">
 
             <div className="cadena-header">
-                <span>ASÍ VA TU CADENA</span>
-                <span className="ultima-badge">
-                    ● ÚLTIMA PALABRA
-                </span>
+                <span>{titulo}</span>
+                {mostrarBadge && (
+                    <span className="ultima-badge">
+                        ● ÚLTIMA PALABRA
+                    </span>
+                )}
             </div>
 
             <ul className="cadena-lista">
