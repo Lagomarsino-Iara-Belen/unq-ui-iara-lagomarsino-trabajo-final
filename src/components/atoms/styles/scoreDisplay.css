@@ -55,3 +55,21 @@
     color: #5c6356;
     font-weight: 500;
 }
+
+@media (max-width: 480px) {
+  .input-group {
+    flex-direction: column;
+  }
+
+  .input-group .btn-generico {
+    width: 100%;
+  }
+
+  .input-group input {
+    padding: 0.9rem 1rem;
+  }
+
+  .reloj-section {
+    margin: 1.25rem auto;
+  }
+}

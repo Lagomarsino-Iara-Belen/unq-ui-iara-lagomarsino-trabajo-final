@@ -1,5 +1,7 @@
 .game-over-container {
+  width: calc(100% - 1.5rem);
   max-width: 720px;
+  box-sizing: border-box;
   margin: 2rem auto;
   font-family: system-ui, -apple-system, sans-serif;
   color: #3d352e;
@@ -11,7 +13,7 @@
 
 .game-over-titulo {
   text-align: center;
-  font-size: 2.25rem;
+  font-size: clamp(1.6rem, 7vw, 2.25rem);
   font-weight: 800;
   color: #2c2621;
   margin: 0 0 2rem 0;
@@ -75,4 +77,39 @@
   font-size: 0.85rem;
   color: #7c746c;
   margin: 0.75rem 0 0 0;
+}
+
+@media (max-width: 600px) {
+  .game-over-container {
+    margin: 0.75rem auto;
+    padding: 1.5rem 1rem;
+    border-radius: 12px;
+  }
+
+  .game-over-titulo {
+    margin-bottom: 1.5rem;
+  }
+
+  .guardar-section {
+    padding: 1rem;
+  }
+
+  .game-over-acciones {
+    flex-direction: column;
+    margin-top: 1.5rem;
+  }
+
+  .game-over-acciones .btn-generico {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .guardar-form {
+    flex-direction: column;
+  }
+
+  .guardar-form .btn-generico {
+    width: 100%;
+  }
 }

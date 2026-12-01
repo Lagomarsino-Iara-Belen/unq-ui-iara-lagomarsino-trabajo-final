@@ -12,6 +12,7 @@
 
 .input-group input {
   flex: 1;
+  min-width: 0;
   padding: 1rem 1.2rem;
   font-size: 1rem;
   border: 1.5px solid #e2dfd7;
@@ -61,8 +62,20 @@
     margin-top: 12px;
 }
 
-.error-msg {
-    color: #dc2626;
-    font-size: 14px;
-    margin-top: 12px;
+@media (max-width: 480px) {
+  .input-group {
+    flex-direction: column;
+  }
+
+  .input-group .btn-generico {
+    width: 100%;
+  }
+
+  .input-group input {
+    padding: 0.9rem 1rem;
+  }
+
+  .reloj-section {
+    margin: 1.25rem auto;
+  }
 }

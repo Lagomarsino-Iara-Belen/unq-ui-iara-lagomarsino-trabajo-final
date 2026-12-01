@@ -1,6 +1,8 @@
 .cadena-header {
   display: flex;
   justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -11,10 +13,12 @@
 .ultima-badge {
   color: #d97757;
 }
+
 .cadena-lista li {
   display: flex;
   align-items: center;
   gap: 0.75rem;
+  min-width: 0;
 }
 
 /* Lista horizontal estilo tarjetas */
@@ -36,6 +40,7 @@
   font-size: 1.1rem;
   font-weight: 500;
   color: #4a453e;
+  overflow-wrap: anywhere;
 }
 
 /* Tarjeta destacada (última palabra) */
@@ -55,4 +60,20 @@
 .flecha {
   color: #a39e93;
   font-size: 1.1rem;
+}
+
+@media (max-width: 600px) {
+  .cadena-lista {
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .cadena-lista li {
+    gap: 0.5rem;
+  }
+
+  .palabra-card {
+    padding: 0.6rem 0.9rem;
+    font-size: 1rem;
+  }
 }
