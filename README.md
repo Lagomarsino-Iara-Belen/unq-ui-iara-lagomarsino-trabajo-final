@@ -39,6 +39,11 @@ npm -v
 git clone https://github.com/Lagomarsino-Iara-Belen/unq-ui-iara-lagomarsino-trabajo-final.git
 ```
 
+Luego ejecuta el siguiente comando
+
+```bash
+cd unq-ui-iara-lagomarsino-trabajo-final
+```
 
 ### 4. Instalar las dependencias
 
