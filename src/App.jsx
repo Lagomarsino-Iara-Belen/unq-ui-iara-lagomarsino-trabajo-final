@@ -18,6 +18,7 @@ function App() {
           <Route path={RUTAS.JUGAR} element={ <Game/> } />
           <Route path={RUTAS.FIN_DEL_JUEGO} element={ <GameOver/> } />
           <Route path={RUTAS.CLASIFICACION} element={ <Leaderboard/> } />
+          <Route path="*" element={ <Home/> } />
         </Routes>
       </GameProvider>
     </BrowserRouter>

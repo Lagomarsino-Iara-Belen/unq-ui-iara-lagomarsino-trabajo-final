@@ -1,5 +1,5 @@
 const config = {
-    API_URL: 'https://word-api-pied.vercel.app/'
+    API_URL: import.meta.env.VITE_API_URL
 };
 
 export default config;

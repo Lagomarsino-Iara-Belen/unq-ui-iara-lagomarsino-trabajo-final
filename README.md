@@ -64,3 +64,11 @@ http://localhost:5173/
 
 Copiala y pegala en cualquier navegador. Para detener el servidor, presioná `Ctrl + C` en la terminal.
 NOTA: Se debe hacer npm start primero y eso general la URL correspondiente. Si copias la URL de ejemplo no va a funcionar, primero porque se necesita levantar el servicio del juego (npm start) y luego usar la URL que genero.
+
+
+## Importante: Archivo .env
+
+La estructura que el archivo .env espera es la siguiente: 
+```
+ VITE_API_URL= https://word-api-pied.vercel.app/
+```
