@@ -10,7 +10,7 @@
 
 nvm permite instalar y cambiar de versión de Node.js fácilmente.
 
-- **Windows:** [nvm-windows](https://github.com/coreybutler/nvm-windows) (descargá el instalador de la última versión).
+- **Windows:** [nvm-windows](https://github.com/nvm-windows/nvm/releases/tag/v2.0.1) (recomendado: instalar nvm-2.0.1-x64-setup.exe , si no sabes cual descarga usar, revisar tus recomendaciones y elegir envase a eso. Las opciones de descarga estan en Assets).
 - **macOS / Linux:** [nvm](https://github.com/nvm-sh/nvm).
 
 Cerrá y volvé a abrir la terminal después de instalarlo.
